@@ -1,0 +1,47 @@
+body{
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    background-image: url('../img/pesos-dolar.jpg');
+    background-repeat: no-repeat;
+    background-size: 100vw 100vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+}
+
+#contenedor{
+    width: 700px;
+    height: 400px;
+    padding: 0 20px;
+    background-color: #c6ceff;
+    border-radius: 10px;
+}
+
+h1{
+    margin: 45px 0;
+    color: #19274e;
+    text-shadow: 2px 2px rgba(0,0,0,0.6);
+    text-align: center;
+}
+
+#contenedor div{
+    padding-top: 15px;
+}
+
+label, input[tyoe="text"], input[tyoe="checkbox"], span, p{
+    color: #4758a3;
+    font-weight: bold;
+}
+
+@media(max-width: 768px){
+    #contenedor{
+        width: 600px;
+        height: 300px;
+        margin: 0 10px;
+        font-size: 16px;
+    }
+}
